@@ -1,0 +1,9 @@
+-std=gnu23
+-g
+-Iinc
+-Wall
+-Wextra
+-lm
+-lraylib
+-L../raylib/lib
+-I../raylib/include
